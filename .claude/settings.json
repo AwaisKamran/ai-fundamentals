@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -)",
+      "Bash(npx tsc *)",
+      "Bash(npx eslint *)",
+      "Bash(curl -s http://localhost:3457/knn)",
+      "Read(//private/tmp/**)",
+      "Bash(pkill -f \"next dev -p 3457\")",
+      "Bash(curl -s -o /dev/null -w \"euclidean: %{http_code}\\\\n\" http://localhost:3002/euclidean-distance)",
+      "Bash(curl -s http://localhost:3002/euclidean-distance)",
+      "Bash(curl -s http://localhost:3002/)",
+      "Bash(npx next *)",
+      "Bash(echo \"=== tsc exit: $? ===\")",
+      "Bash(node -e \"const fs=require\\('fs'\\);const b=fs.readFileSync\\('public/ladybug.png'\\);console.log\\('bytes:',b.length\\);if\\(b.slice\\(0,8\\).toString\\('hex'\\)==='89504e470d0a1a0a'\\){console.log\\('PNG width:',b.readUInt32BE\\(16\\),'height:',b.readUInt32BE\\(20\\)\\);}else{console.log\\('not a PNG header'\\);}\")",
+      "Bash(curl -s -o /dev/null -w \"localhost:3000/unsupervised-learning -> HTTP %{http_code}\\\\n\" http://localhost:3000/unsupervised-learning)",
+      "Bash(curl -s -o /dev/null -w \"page -> HTTP %{http_code}\\\\n\" http://localhost:3000/unsupervised-learning)",
+      "Bash(echo \"tsc exit: $?\")",
+      "Read(//tmp/**)",
+      "Bash(echo \"eslint exit: $?\")",
+      "Bash(echo \"started pid $!\")",
+      "Bash(curl -s http://localhost:3001/decision-trees)",
+      "Bash(kill 79161)"
+    ]
+  }
+}
